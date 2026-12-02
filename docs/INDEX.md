@@ -1,6 +1,6 @@
 # Documentation index — Zoho Deluge Agent
 
-Structured Zoho ecosystem reference for agents and developers. **10 domains**, 1:1 with plugin skills.
+Structured Zoho ecosystem reference for agents and developers. **11 domains**, 1:1 with plugin skills.
 
 **Languages:** [English](en/) · [Español](es/)
 
@@ -70,6 +70,12 @@ Structured Zoho ecosystem reference for agents and developers. **10 domains**, 1
 |----|----|-------|
 | [en/patterns/production.md](en/patterns/production.md) | [es/patterns/production.md](es/patterns/production.md) | `zoho-patterns` |
 
+## 11. CRM Functions (Node.js)
+
+| EN | ES | Skill |
+|----|----|-------|
+| [en/functions/crm-functions-nodejs.md](en/functions/crm-functions-nodejs.md) | [es/functions/crm-functions-nodejs.md](es/functions/crm-functions-nodejs.md) | `zoho-crm-functions-nodejs` |
+
 ---
 
 ## Legacy
@@ -91,6 +97,7 @@ zoho-integration-tasks  → integration-tasks/
 zoho-public-apis        → apis/
 zoho-analytics-sql      → analytics/
 zoho-patterns           → patterns/
+zoho-crm-functions-nodejs → functions/
 ```
 
 Prefix with `docs/en/` or `docs/es/`.

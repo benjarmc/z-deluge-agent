@@ -27,7 +27,7 @@ z-deluge-agent.zip
 └── skills/
     ├── zoho-deluge-core/
     ├── zoho-deluge-creator/
-    ├── ... (10 skills)
+    ├── ... (11 skills)
 ```
 
 ## 2. Upload in Claude
@@ -75,7 +75,7 @@ Re-upload the zip (or uninstall the previous version first).
 | Format | `.zip` only — if you have `.plugin`, rename it to `.zip` |
 | `docs/` | Not inside the zip; operational content is in each `SKILL.md`. For long reference, also add a Project with `docs/en/` or `docs/es/` |
 | GitHub marketplace | Alternative: `/plugin marketplace add benjarmc/z-deluge-agent` in Claude Code |
-| 10 skills | See the table in `README.md` |
+| 11 skills | See the table in `README.md` |
 
 ## Troubleshooting
 

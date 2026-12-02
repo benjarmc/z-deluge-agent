@@ -4,12 +4,12 @@
     "name": "benjarmc",
     "email": "benjamin@dconquest.io"
   },
-  "description": "Bilingual (EN/ES) documentation toolkit and 10 skills for the Zoho universe: Deluge, Creator, Client Scripts, COQL, Widgets, Integration Tasks, REST APIs, and Analytics SQL. / Toolkit bilingüe (EN/ES) de documentación y 10 skills para el universo Zoho.",
+  "description": "Bilingual (EN/ES) documentation toolkit and 11 skills for the Zoho universe: Deluge, Creator, Client Scripts, CRM Functions (Node.js), COQL, Widgets, Integration Tasks, REST APIs, and Analytics SQL. / Toolkit bilingüe (EN/ES) de documentación y 11 skills para el universo Zoho.",
   "plugins": [
     {
       "name": "z-deluge-agent",
       "source": "./plugins/z-deluge-agent",
-      "description": "10 modular skills to write, review, and debug Zoho ecosystem code (English and Spanish). / 10 skills modulares para escribir, revisar y depurar código en el ecosistema Zoho (inglés y español).",
+      "description": "11 modular skills to write, review, and debug Zoho ecosystem code (English and Spanish). / 11 skills modulares para escribir, revisar y depurar código en el ecosistema Zoho (inglés y español).",
       "category": "development",
       "keywords": [
         "zoho",
@@ -19,6 +19,8 @@
         "coql",
         "widgets",
         "analytics-sql",
+        "crm-functions",
+        "nodejs",
         "apis"
       ]
     }

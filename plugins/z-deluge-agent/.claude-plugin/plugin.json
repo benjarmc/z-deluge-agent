@@ -1,7 +1,7 @@
 {
   "name": "z-deluge-agent",
-  "version": "1.2.0",
-  "description": "Zoho ecosystem documentation and skills (EN/ES): Deluge, Creator, CRM Client Scripts, COQL, CRM/Creator Widgets, Integration Tasks, REST APIs, and Analytics SQL. / Documentación y skills del ecosistema Zoho (EN/ES).",
+  "version": "1.3.0",
+  "description": "Zoho ecosystem documentation and skills (EN/ES): Deluge, Creator, CRM Client Scripts, CRM Functions in Node.js, COQL, CRM/Creator Widgets, Integration Tasks, REST APIs, and Analytics SQL. / Documentación y skills del ecosistema Zoho (EN/ES).",
   "author": {
     "name": "benjarmc",
     "url": "https://github.com/benjarmc/z-deluge-agent"
@@ -22,6 +22,9 @@
     "zoho-books",
     "zoho-desk",
     "zoho-analytics",
-    "analytics-sql"
+    "analytics-sql",
+    "crm-functions",
+    "nodejs",
+    "zrc"
   ]
 }

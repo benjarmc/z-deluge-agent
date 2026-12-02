@@ -4,7 +4,7 @@ Bilingual (EN/ES) skills and documentation toolkit for the full Zoho ecosystem.
 
 Toolkit bilingüe (EN/ES) de skills y documentación para el ecosistema Zoho.
 
-## Skills (10)
+## Skills (11)
 
 | # | Skill | Domain / Dominio |
 |---|-------|------------------|
@@ -18,6 +18,7 @@ Toolkit bilingüe (EN/ES) de skills y documentación para el ecosistema Zoho.
 | 8 | `zoho-public-apis` | REST OAuth: CRM v8, Books, Desk |
 | 9 | `zoho-analytics-sql` | Analytics SQL, CloudSQL API |
 | 10 | `zoho-patterns` | Null safety, limits, troubleshooting |
+| 11 | `zoho-crm-functions-nodejs` | CRM Functions in Node.js (basicIO, ZRC, PDF, Send Mail) |
 
 Each skill: `SKILL.md` (loaded by the agent; bilingual YAML; replies in the user's language), `SKILL.en.md` (full English body), `reference.md` (EN + ES doc pointers).
 
@@ -40,6 +41,7 @@ Examples:
 - "Review this Creator Deluge script" / "Revisa este script Deluge de Creator" → `zoho-deluge-creator`
 - "Client Script to validate RFC" → `zoho-crm-client-script`
 - "COQL for open deals" → `zoho-crm-coql`
+- "Scheduled Node.js function that emails a PDF" / "Función Node.js programada que envíe un PDF" → `zoho-crm-functions-nodejs`
 
 ## Layout
 

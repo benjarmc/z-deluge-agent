@@ -1,6 +1,6 @@
 # Z Deluge Agent
 
-Structured documentation and agent skills for the full Zoho universe: **Deluge**, **Creator**, **CRM Client Scripts**, **COQL**, **Widgets**, **Integration Tasks**, **REST APIs**, and **Analytics SQL**.
+Structured documentation and agent skills for the full Zoho universe: **Deluge**, **Creator**, **CRM Client Scripts**, **CRM Functions (Node.js)**, **COQL**, **Widgets**, **Integration Tasks**, **REST APIs**, and **Analytics SQL**.
 
 Documentación estructurada y skills de agente para todo el universo Zoho.
 
@@ -9,7 +9,7 @@ Inspired by [zoho-deluge-toolkit](https://github.com/creatorscripts/zoho-deluge-
 **Languages / Idiomas:** English · Español  
 Docs: [`docs/en/`](docs/en/) · [`docs/es/`](docs/es/) · index: [`docs/INDEX.md`](docs/INDEX.md)
 
-## Skills (10)
+## Skills (11)
 
 | # | Skill | English | Español |
 |---|-------|---------|---------|
@@ -23,6 +23,7 @@ Docs: [`docs/en/`](docs/en/) · [`docs/es/`](docs/es/) · index: [`docs/INDEX.md
 | 8 | `zoho-public-apis` | CRM v8, Books, Desk, OAuth, REST (not deep COQL) | CRM v8, Books, Desk, OAuth, REST (sin COQL profundo) |
 | 9 | `zoho-analytics-sql` | Analytics SQL, Query Tables, CloudSQL API | SQL Analytics, Query Tables, CloudSQL API |
 | 10 | `zoho-patterns` | Null safety, API limits, troubleshooting | Null safety, límites API, troubleshooting |
+| 11 | `zoho-crm-functions-nodejs` | CRM Functions in Node.js: basicIO, ZRC, Files, Send Mail, PDF without npm | Functions de CRM en Node.js: basicIO, ZRC, Files, Send Mail, PDF sin npm |
 
 Location / Ubicación: `plugins/z-deluge-agent/skills/` and `.cursor/skills/`
 
@@ -38,6 +39,7 @@ docs/
     ├── deluge/language.md
     ├── creator/deluge-in-creator.md
     ├── client-script/crm.md
+    ├── functions/crm-functions-nodejs.md
     ├── coql/crm-coql.md
     ├── widgets/crm.md | creator.md
     ├── integration-tasks/index.md
@@ -96,7 +98,7 @@ ChatGPT no usa skills ni plugins nativos. Usa [`chatgpt/`](chatgpt/):
 ```
 z-deluge-agent/
 ├── .claude-plugin/marketplace.json
-├── .cursor/skills/              ← symlinks to the 10 skills
+├── .cursor/skills/              ← symlinks to the 11 skills
 ├── chatgpt/                     ← Custom GPT prompt + manifest (EN + ES)
 ├── claude/                      ← local plugin upload guide (EN + ES)
 ├── docs/en/  docs/es/           ← bilingual reference
